@@ -6,7 +6,8 @@
 /node_modules
 /.pnp
 .pnp.js
-/.yarn
+/.yarn/*
+!/.yarn/patches
 
 # testing
 /coverage
